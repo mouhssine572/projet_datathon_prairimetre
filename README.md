@@ -17,6 +17,15 @@
 </p>
 
 <p align="center">
+  🥇 <b>1<sup>re</sup> place au Datathon 2026 de la Région Normandie</b> 🥇
+</p>
+
+<p align="center">
+  Nous avons réalisé ce projet dans le cadre du Datathon de la Région Normandie, où nous avons
+  remporté la première place. Ce fut une expérience formidable et enrichissante.
+</p>
+
+<p align="center">
   <img src="images%20readme/accueil.png" alt="L'accueil de Prairimètre" width="900">
 </p>
 
