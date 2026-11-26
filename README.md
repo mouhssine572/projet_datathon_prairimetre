@@ -48,6 +48,8 @@ elle a été retournée, ou si elle est sortie de la PAC tout en restant verte.
   </tr>
 </table>
 
+> Le projet en un document : [descriptif (PDF)](docs/Descriptif_projet_Prairimetre.pdf) · [ce README en PDF](README.pdf)
+
 Toutes les données sont **ouvertes** (IGN, Agreste, Copernicus, data.gouv.fr, Sandre, Hub'Eau), et
 aucun chiffre de l'application n'est écrit à la main : tout est recalculé à partir des sources.
 
@@ -172,8 +174,8 @@ Le dépôt contient le code et les résultats satellite, pas les données (trop 
 
 1. Récupérer le code :
    ```
-   git clone https://github.com/hippolyteperraud/Datathon-Normandie.git
-   cd Datathon-Normandie
+   git clone https://github.com/mouhssine572/projet_prairimetre.git
+   cd projet_prairimetre
    ```
 2. Installer les dépendances :
    ```
@@ -254,9 +256,9 @@ Tests du moteur : `python -m unittest discover tests`.
 | `prairimetre/` | Le moteur : téléchargement, contrôles, calculs, satellite |
 | `scripts/` | Nitrates, vérifications, précision du satellite |
 | `verification/` | Résultats et preuves de la vérification satellite |
-| `sorties/` | Tables de résultats lues par l'application |
+| `sorties/` | Tables de résultats lues par l'application (générées par `python -m prairimetre recalculer` ; pas sur GitHub) |
 | `data/` | Les données (dans le zip ; pas sur GitHub) |
-| `docs/` | Documents du projet |
+| `docs/` | Documents du projet ([descriptif en PDF](docs/Descriptif_projet_Prairimetre.pdf)) |
 | `tests/` | Tests du moteur |
 
 ---
